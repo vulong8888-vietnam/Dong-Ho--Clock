@@ -1,0 +1,10 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+# Khóa ký ứng dụng: tuyệt đối không đưa lên GitHub
+*.jks
+*.keystore
+*.p12
+keystore.properties
