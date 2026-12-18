@@ -34,6 +34,7 @@ Chính sách quyền riêng tư mẫu nằm ở **PRIVACY_POLICY.md** (nhớ đi
 - APK debug ký bằng khóa debug, chỉ để cài thử. Bản đưa lên Google Play phải ký bằng khóa của bạn.
 - Một số hãng máy (Xiaomi, Oppo, Vivo, Huawei) tự tắt ứng dụng chạy nền để tiết kiệm pin. Nếu báo thức không kêu, hãy cho Đồng Hồ chạy nền không hạn chế trong cài đặt pin.
 - Phông chữ Inter đã nhúng sẵn trong app (thư mục `fonts/`, giấy phép OFL), nên giao diện hiển thị đúng cả khi không có mạng. Muốn đổi phông, thay file trong `fonts/` rồi chạy `python3 tools/embed_fonts.py`.
+- Thời tiết hiện tại (nhiệt độ, độ ẩm) lấy từ Open-Meteo theo thành phố bạn chọn, hiện cùng dòng ngày tháng. **Gói miễn phí của Open-Meteo không dùng cho ứng dụng có quảng cáo**, xem mục "Thời tiết" trong **HUONG_DAN_GOOGLE_PLAY.md** trước khi đăng.
 - Quảng cáo Google AdMob hiện toàn màn hình tối đa một lần mỗi ngày, vào lần mở app đầu tiên trong ngày. Mặc định dùng quảng cáo thử nghiệm của Google, muốn dùng quảng cáo thật xem mục "Quảng cáo AdMob" trong **HUONG_DAN_GOOGLE_PLAY.md**. Bản debug luôn dùng quảng cáo thử nghiệm.
 
 ## Sửa giao diện

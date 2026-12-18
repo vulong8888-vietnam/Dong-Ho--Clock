@@ -100,6 +100,13 @@ Mục đích là quảng cáo, phân tích và chống gian lận. Dữ liệu �
 
 Ở mục **Target audience**, không chọn nhóm trẻ em. App này không dành cho trẻ em.
 
+## Thời tiết (Open-Meteo)
+
+Ứng dụng gọi `api.open-meteo.com` để lấy nhiệt độ và độ ẩm của thành phố người dùng chọn. Không xin quyền vị trí.
+
+- **Giấy phép:** gói miễn phí của Open-Meteo **chỉ dành cho mục đích phi thương mại**, và trang điều khoản của họ coi ứng dụng có quảng cáo là thương mại. Vì Đồng Hồ có quảng cáo AdMob, trước khi đăng Google Play bạn cần mua gói thương mại của Open-Meteo (xem trang Pricing của họ) hoặc đổi sang dịch vụ thời tiết khác. Gói miễn phí cũng yêu cầu ghi nguồn theo giấy phép CC BY 4.0.
+- **Data safety:** thêm việc ứng dụng gửi yêu cầu mạng (địa chỉ IP) tới dịch vụ thời tiết. Tọa độ gửi đi là của thành phố đã chọn, không phải vị trí thiết bị.
+
 ## Kiểm tra trước khi nộp
 
 - Cài thử bản debug trên điện thoại thật. Đặt báo thức sau 2 phút, khóa máy và chờ. Màn hình báo thức phải hiện lên và có chuông.
